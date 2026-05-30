@@ -1,0 +1,1320 @@
+{
+    "metadata": {
+        "mode": "BP",
+        "start_idx": 0,
+        "end_idx": 36
+    },
+    "nodes": [
+        {
+            "id": "4480781520",
+            "name": "layers.0.attention.q_proj:out",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0375,
+                "std": 0.6269
+            }
+        },
+        {
+            "id": "4315831888",
+            "name": "layers.0.attention.q_proj:in0",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0565,
+                "std": 0.9664
+            }
+        },
+        {
+            "id": "4480781680",
+            "name": "layers.0.attention.softmax:out",
+            "label": "Tensor\n[1, 10, 10]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    10
+                ],
+                "mean": 0.1,
+                "std": 0.0314
+            }
+        },
+        {
+            "id": "4480782160",
+            "name": "layers.0.attention.softmax:in0",
+            "label": "Tensor\n[1, 10, 10]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    10
+                ],
+                "mean": -0.0101,
+                "std": 0.3408
+            }
+        },
+        {
+            "id": "4480782240",
+            "name": "layers.0.attention.out_proj:out",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.013,
+                "std": 0.1545
+            }
+        },
+        {
+            "id": "4480782560",
+            "name": "layers.0.attention.out_proj:in0",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0153,
+                "std": 0.1868
+            }
+        },
+        {
+            "id": "4480782480",
+            "name": "layers.0.add1:out",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0435,
+                "std": 1.0035
+            }
+        },
+        {
+            "id": "4480782080",
+            "name": "layers.0.add1:in0",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0565,
+                "std": 0.9664
+            }
+        },
+        {
+            "id": "4480782000",
+            "name": "layers.0.add1:in1",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.013,
+                "std": 0.1545
+            }
+        },
+        {
+            "id": "4480781920",
+            "name": "layers.0.ffn.fc1:in0",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0,
+                "std": 1.0031
+            }
+        },
+        {
+            "id": "4480782800",
+            "name": "layers.0.ffn.fc2:out",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0088,
+                "std": 0.2393
+            }
+        },
+        {
+            "id": "4480782960",
+            "name": "layers.0.add2:out",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0088,
+                "std": 1.0276
+            }
+        },
+        {
+            "id": "4480783040",
+            "name": "layers.1.attention.q_proj:out",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.084,
+                "std": 0.5139
+            }
+        },
+        {
+            "id": "4480783120",
+            "name": "layers.1.attention.q_proj:in0",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0,
+                "std": 1.0031
+            }
+        },
+        {
+            "id": "4480783200",
+            "name": "layers.1.attention.softmax:in0",
+            "label": "Tensor\n[1, 10, 10]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    10
+                ],
+                "mean": 0.0253,
+                "std": 0.3399
+            }
+        },
+        {
+            "id": "4480783760",
+            "name": "layers.1.attention.out_proj:in0",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0046,
+                "std": 0.3552
+            }
+        },
+        {
+            "id": "4480783680",
+            "name": "layers.1.add1:out",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0265,
+                "std": 1.0113
+            }
+        },
+        {
+            "id": "4480783440",
+            "name": "layers.1.add1:in0",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0,
+                "std": 1.0031
+            }
+        },
+        {
+            "id": "4480783360",
+            "name": "layers.1.add1:in1",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0265,
+                "std": 0.2282
+            }
+        },
+        {
+            "id": "4480783280",
+            "name": "layers.1.ffn.fc1:in0",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 1.0031
+            }
+        },
+        {
+            "id": "4480783920",
+            "name": "layers.1.ffn.fc2:out",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0182,
+                "std": 0.2295
+            }
+        },
+        {
+            "id": "4480784080",
+            "name": "layers.1.add2:out",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0182,
+                "std": 1.0466
+            }
+        },
+        {
+            "id": "4480782640",
+            "name": "layers.2.attention.q_proj:out",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0161,
+                "std": 0.5753
+            }
+        },
+        {
+            "id": "4480784000",
+            "name": "layers.2.attention.q_proj:in0",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0,
+                "std": 1.0031
+            }
+        },
+        {
+            "id": "4480784240",
+            "name": "layers.2.attention.k_proj:in0",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0,
+                "std": 1.0031
+            }
+        },
+        {
+            "id": "4480784400",
+            "name": "layers.2.attention.softmax:in0",
+            "label": "Tensor\n[1, 10, 10]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    10
+                ],
+                "mean": -0.0426,
+                "std": 0.3099
+            }
+        },
+        {
+            "id": "4480784880",
+            "name": "layers.2.attention.out_proj:in0",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0451,
+                "std": 0.3005
+            }
+        },
+        {
+            "id": "4480784800",
+            "name": "layers.2.add1:out",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0641,
+                "std": 1.0157
+            }
+        },
+        {
+            "id": "4480784560",
+            "name": "layers.2.add1:in0",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0,
+                "std": 1.0031
+            }
+        },
+        {
+            "id": "4480784480",
+            "name": "layers.2.add1:in1",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0641,
+                "std": 0.1987
+            }
+        },
+        {
+            "id": "4480784320",
+            "name": "layers.2.ffn.fc1:in0",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 1.0031
+            }
+        },
+        {
+            "id": "4480785040",
+            "name": "layers.2.ffn.fc2:out",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.032,
+                "std": 0.2717
+            }
+        },
+        {
+            "id": "4480785200",
+            "name": "layers.2.add2:out",
+            "label": "Tensor\n[1, 10, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.032,
+                "std": 1.0404
+            }
+        },
+        {
+            "id": "4480784720",
+            "name": "fc_out:out",
+            "label": "Tensor\n[1, 5]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    5
+                ],
+                "mean": 0.1646,
+                "std": 0.4146
+            }
+        },
+        {
+            "id": "4480783600",
+            "name": "fc_out:in0",
+            "label": "Tensor\n[1, 16]",
+            "type": "activation",
+            "data": {
+                "shape": [
+                    1,
+                    16
+                ],
+                "mean": 0.0,
+                "std": 0.4942
+            }
+        }
+    ],
+    "edges": [
+        {
+            "source": "4315831888",
+            "target": "4480781520",
+            "layer_name": "layers.0.attention.q_proj",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.0059,
+                "std": 0.1434
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0006
+            }
+        },
+        {
+            "source": "4315831888",
+            "target": "4480781520",
+            "layer_name": "layers.0.attention.k_proj",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.0097,
+                "std": 0.1432
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0,
+                "std": 0.001
+            }
+        },
+        {
+            "source": "4315831888",
+            "target": "4480781520",
+            "layer_name": "layers.0.attention.v_proj",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.0107,
+                "std": 0.1409
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0029,
+                "std": 0.0069
+            }
+        },
+        {
+            "source": "4480782160",
+            "target": "4480781680",
+            "layer_name": "layers.0.attention.softmax",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    10
+                ],
+                "mean": 0.0011,
+                "std": 0.0168
+            }
+        },
+        {
+            "source": "4480782560",
+            "target": "4480782240",
+            "layer_name": "layers.0.attention.out_proj",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.0052,
+                "std": 0.1411
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0252
+            }
+        },
+        {
+            "source": "4480782080",
+            "target": "4480782480",
+            "layer_name": "layers.0.add1",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0162
+            }
+        },
+        {
+            "source": "4480782000",
+            "target": "4480782480",
+            "layer_name": "layers.0.add1",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0162
+            }
+        },
+        {
+            "source": "4480781520",
+            "target": "4480782080",
+            "layer_name": "layers.0.norm1",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16
+                ],
+                "mean": 1.0,
+                "std": 0.0
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0666
+            }
+        },
+        {
+            "source": "4480781920",
+            "target": "4480782560",
+            "layer_name": "layers.0.ffn.fc1",
+            "edge_weight1_fwd": {
+                "shape": [
+                    32,
+                    16
+                ],
+                "mean": 0.0018,
+                "std": 0.147
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    32,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0176
+            }
+        },
+        {
+            "source": "4480782000",
+            "target": "4480781920",
+            "layer_name": "layers.0.ffn.relu",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    32
+                ],
+                "mean": -0.0009,
+                "std": 0.0055
+            }
+        },
+        {
+            "source": "4480782560",
+            "target": "4480782800",
+            "layer_name": "layers.0.ffn.fc2",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16,
+                    32
+                ],
+                "mean": 0.0028,
+                "std": 0.1026
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16,
+                    32
+                ],
+                "mean": -0.0,
+                "std": 0.0332
+            }
+        },
+        {
+            "source": "4480782800",
+            "target": "4480782960",
+            "layer_name": "layers.0.add2",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0136
+            }
+        },
+        {
+            "source": "4480782000",
+            "target": "4480782960",
+            "layer_name": "layers.0.add2",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0136
+            }
+        },
+        {
+            "source": "4480782000",
+            "target": "4480782240",
+            "layer_name": "layers.0.norm2",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16
+                ],
+                "mean": 1.0,
+                "std": 0.0
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16
+                ],
+                "mean": -0.0044,
+                "std": 0.0561
+            }
+        },
+        {
+            "source": "4480783120",
+            "target": "4480783040",
+            "layer_name": "layers.1.attention.q_proj",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.005,
+                "std": 0.1422
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0027
+            }
+        },
+        {
+            "source": "4480782800",
+            "target": "4480783120",
+            "layer_name": "layers.1.attention.k_proj",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.018,
+                "std": 0.1439
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0027
+            }
+        },
+        {
+            "source": "4480783040",
+            "target": "4480782800",
+            "layer_name": "layers.1.attention.v_proj",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.0105,
+                "std": 0.1371
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0303
+            }
+        },
+        {
+            "source": "4480783200",
+            "target": "4480782800",
+            "layer_name": "layers.1.attention.softmax",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    10
+                ],
+                "mean": 0.0001,
+                "std": 0.0131
+            }
+        },
+        {
+            "source": "4480783760",
+            "target": "4480783120",
+            "layer_name": "layers.1.attention.out_proj",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.0023,
+                "std": 0.1497
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0431
+            }
+        },
+        {
+            "source": "4480783440",
+            "target": "4480783680",
+            "layer_name": "layers.1.add1",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0139
+            }
+        },
+        {
+            "source": "4480783360",
+            "target": "4480783680",
+            "layer_name": "layers.1.add1",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0139
+            }
+        },
+        {
+            "source": "4480783040",
+            "target": "4480783440",
+            "layer_name": "layers.1.norm1",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16
+                ],
+                "mean": 1.0,
+                "std": 0.0
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16
+                ],
+                "mean": 0.001,
+                "std": 0.0614
+            }
+        },
+        {
+            "source": "4480783280",
+            "target": "4480783760",
+            "layer_name": "layers.1.ffn.fc1",
+            "edge_weight1_fwd": {
+                "shape": [
+                    32,
+                    16
+                ],
+                "mean": 0.0097,
+                "std": 0.1465
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    32,
+                    16
+                ],
+                "mean": 0.0,
+                "std": 0.0149
+            }
+        },
+        {
+            "source": "4480783360",
+            "target": "4480783280",
+            "layer_name": "layers.1.ffn.relu",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    32
+                ],
+                "mean": -0.0007,
+                "std": 0.0048
+            }
+        },
+        {
+            "source": "4480783760",
+            "target": "4480783920",
+            "layer_name": "layers.1.ffn.fc2",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16,
+                    32
+                ],
+                "mean": -0.0036,
+                "std": 0.0957
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16,
+                    32
+                ],
+                "mean": -0.0,
+                "std": 0.0351
+            }
+        },
+        {
+            "source": "4480783920",
+            "target": "4480784080",
+            "layer_name": "layers.1.add2",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0,
+                "std": 0.0131
+            }
+        },
+        {
+            "source": "4480783360",
+            "target": "4480784080",
+            "layer_name": "layers.1.add2",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0,
+                "std": 0.0131
+            }
+        },
+        {
+            "source": "4480783360",
+            "target": "4480783120",
+            "layer_name": "layers.1.norm2",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16
+                ],
+                "mean": 1.0,
+                "std": 0.0
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16
+                ],
+                "mean": 0.0015,
+                "std": 0.0637
+            }
+        },
+        {
+            "source": "4480784000",
+            "target": "4480782640",
+            "layer_name": "layers.2.attention.q_proj",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.0035,
+                "std": 0.1446
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0042
+            }
+        },
+        {
+            "source": "4480784240",
+            "target": "4480784000",
+            "layer_name": "layers.2.attention.k_proj",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": 0.0031,
+                "std": 0.1447
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.005
+            }
+        },
+        {
+            "source": "4480782640",
+            "target": "4480784240",
+            "layer_name": "layers.2.attention.v_proj",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": 0.007,
+                "std": 0.1404
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0414
+            }
+        },
+        {
+            "source": "4480784400",
+            "target": "4480784240",
+            "layer_name": "layers.2.attention.softmax",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    10
+                ],
+                "mean": 0.0096,
+                "std": 0.0231
+            }
+        },
+        {
+            "source": "4480784880",
+            "target": "4480784000",
+            "layer_name": "layers.2.attention.out_proj",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": 0.0079,
+                "std": 0.1475
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16,
+                    16
+                ],
+                "mean": 0.0,
+                "std": 0.0346
+            }
+        },
+        {
+            "source": "4480784560",
+            "target": "4480784800",
+            "layer_name": "layers.2.add1",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0126
+            }
+        },
+        {
+            "source": "4480784480",
+            "target": "4480784800",
+            "layer_name": "layers.2.add1",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": -0.0,
+                "std": 0.0126
+            }
+        },
+        {
+            "source": "4480782640",
+            "target": "4480784560",
+            "layer_name": "layers.2.norm1",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16
+                ],
+                "mean": 1.0,
+                "std": 0.0
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16
+                ],
+                "mean": 0.002,
+                "std": 0.0564
+            }
+        },
+        {
+            "source": "4480784320",
+            "target": "4480784880",
+            "layer_name": "layers.2.ffn.fc1",
+            "edge_weight1_fwd": {
+                "shape": [
+                    32,
+                    16
+                ],
+                "mean": 0.001,
+                "std": 0.1441
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    32,
+                    16
+                ],
+                "mean": 0.0,
+                "std": 0.0119
+            }
+        },
+        {
+            "source": "4480784480",
+            "target": "4480784320",
+            "layer_name": "layers.2.ffn.relu",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    32
+                ],
+                "mean": -0.0015,
+                "std": 0.0047
+            }
+        },
+        {
+            "source": "4480784880",
+            "target": "4480785040",
+            "layer_name": "layers.2.ffn.fc2",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16,
+                    32
+                ],
+                "mean": -0.0045,
+                "std": 0.099
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16,
+                    32
+                ],
+                "mean": -0.0,
+                "std": 0.0331
+            }
+        },
+        {
+            "source": "4480785040",
+            "target": "4480785200",
+            "layer_name": "layers.2.add2",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0,
+                "std": 0.0123
+            }
+        },
+        {
+            "source": "4480784480",
+            "target": "4480785200",
+            "layer_name": "layers.2.add2",
+            "edge_weight1_fwd": null,
+            "edge_weight2_bwd": {
+                "shape": [
+                    1,
+                    10,
+                    16
+                ],
+                "mean": 0.0,
+                "std": 0.0123
+            }
+        },
+        {
+            "source": "4480784480",
+            "target": "4480784000",
+            "layer_name": "layers.2.norm2",
+            "edge_weight1_fwd": {
+                "shape": [
+                    16
+                ],
+                "mean": 1.0,
+                "std": 0.0
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    16
+                ],
+                "mean": 0.0237,
+                "std": 0.0886
+            }
+        },
+        {
+            "source": "4480783600",
+            "target": "4480784720",
+            "layer_name": "fc_out",
+            "edge_weight1_fwd": {
+                "shape": [
+                    5,
+                    16
+                ],
+                "mean": -0.0095,
+                "std": 0.1393
+            },
+            "edge_weight2_bwd": {
+                "shape": [
+                    5,
+                    16
+                ],
+                "mean": 0.0,
+                "std": 0.1764
+            }
+        }
+    ]
+}
