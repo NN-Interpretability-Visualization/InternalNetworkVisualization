@@ -1,6 +1,6 @@
 # Neural Network Visualization and Analysis Tools
 
-This repository provides a collection of tools and experiments to visualize and understand the inner workings of neural networks. It focuses on two key areas: analyzing feature signals as they propagate through the network and gaining insights into the nitty-gritty of optimization steps during training.
+This repository provides a collection of tools and experiments to visualize and understand the inner workings of neural networks. It focuses on two key areas: analyzing feature signals as they propagate through the network and gaining insights into the nitty-gritty of optimization steps during training. It also analyses the information flow bottlenecks of the Neural Networks and its leverage over peformance metrics.
 
 ---
 
